@@ -20,7 +20,7 @@
 ## Principais Desafios:
 	- Falta de dados em certas áreas;
 	- "viés" = Forma errada de aprendizado que alguns algoritmos podem desenvolver por um desbalanceamento das amostras;
-		* O "Viés" gera a não representação ou o falso simbolismo do mundo erral;
+		* O "Viés" gera a não representação ou o falso simbolismo do mundo real;
 
 ## Principais Tarefas do pré-processamento de dados:
 	- Tratar dados faltosos (Campos faltosos);
