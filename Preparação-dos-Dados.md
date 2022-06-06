@@ -11,8 +11,8 @@
 
 ## Tipos de dados:
     - Numérico:
-	  * Contínuos (Crescentes) -> Idade; 
-	  * Discretos (Métricos)   -> Altura; quantidade de filhos;
+	  * Contínuos (Crescentes - Float - Conjunto dos Reais) -> Idade; 
+	  * Discretos (Métricos - Int - Conjunto dos inteiros ) -> Altura; quantidade de filhos;
     - Categórico:
 	  * Ordinais (Ordenação e comparação) -> Exemplos: Hierarquia; Tamanho (Pequeno, médio e grande);
 	  * Nominais (Diferenciação) -> Exemplos: Nome; CPF; Cores;
