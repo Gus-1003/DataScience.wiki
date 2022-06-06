@@ -27,22 +27,42 @@
 		2.3. É mais econômico em relação ao uso de armazenamento de dados;
 		2.4. Taxa de aprendizagem = Velocidade de adaptação do sistema às mudanças dos dados. Possuindo a desvantagem de: mais Aprendizagem = menos memoria;
 				
+### Predição X Interpretação / Inferência:
+        1 Predição = Interesse na performance preditiva (Ver passos a frente);
+        2 Interpretação = Interesse em entender a relação entre variáveis;
+
+        _**Problema: Modelos facilmente interpretáveis normalmente têm pior performance preditiva;**_
+
 
 ### Aprendizado Indutivo (Machine Learning):
-	1 Supervisionado (Visa encontrar valores):
-		1.1. Classificação;
-		1.2. Regressão;
-	2 Aprendizado semi-supervisionado (Quando a penas metade do banco está rotulado e usamos a essa metade para rotulas outros):
+	1 Supervisionado:
+                * Quando os dados incluídos para treinar o algoritmo incluem a solução desejada, ou rótulo ("Label")
+		1.1. Classificação - Variável a ser predita é qualitativa (Categóricas);
+		1.2. Regressão - Variável a ser predita é quantitativa (Numéricas);
+	2 Aprendizado semi-supervisionado:
+                * A partir de alguns dados com rótulo ele procura o padrão para identificar amostras parecidas;
 		2.1. Aprendizado Ativo: Estratégia que seleciona as melhores amostras para criação de um modelo sólido;
 		2.2. Aprendizado por reforço: Reforçar e recompensar ações consideradas positivas e punir ações consideradas negativas;
-	3 Não Supervisionado (Visa descobrir padrões):
+	3 Não Supervisionado:
+                * O algoritmo sem rótulo pega alguma característica ou conjunto de características e tenta encontrar um padrão 
 		3.1. Agrupamento;
 		3.2. Associação;
+        4 Aprendizado por Reforço:
+                * Interação com um ambiente dinâmico com feedback em termos de premiações e punições;
+
+
+### Razões que levam a uma performance preditiva ruim:
+        1 Pré-processamento inadequado dos dados
+        2 Validação inadequada dos algoritmos (Erro na decisão de qual seria o melhor algoritmo e quais seriam os melhores hiper-paramentros)
+        3 Extrapolação inadequada - Treinar em uma população e aplicar em outra.
+        4 sobreajuste
+
+
 
 ### Tipos de algoritmo de machine learning:
 	1 Simbólicos: Constroem representações simbólicas dos conceitos;
 		1.1. Regras;
-		1.2. Árvores de Decisão;
+		1.2. Árvores de Decisão;# 
 	2 Estatísticos: Fazem uso de fórmulas estatísticas e cálculos de probabilidade;
 		2.1. Naive Bayes;
 	3 Baseado em Exemplos: Visa classificar amostras inéditas a partir de amostras conhecidas;
